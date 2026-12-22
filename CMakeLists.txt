@@ -65,6 +65,7 @@ option(YOSYS_WITH_PYTHON "Enable Python integration" OFF)
 
 option(YOSYS_USE_BUNDLED_LIBS "Use bundled third-party libraries" OFF)
 
+set(YOSYS_GHDL_DIR "" CACHE PATH "GHDL install prefix for the static VHDL frontend (empty to disable)")
 set(YOSYS_VERIFIC_DIR "" CACHE FILEPATH "Path to the Verific source code (empty to disable)")
 set(YOSYS_VERIFIC_COMPONENTS "" CACHE STRING
 	"List of Verific components to link (empty for autodetect)")
@@ -338,6 +339,7 @@ add_feature_info(with_editline YOSYS_ENABLE_EDITLINE "Using editline for prompt 
 add_feature_info(with_tcl YOSYS_ENABLE_TCL "Tcl scripting and SDC parsing")
 add_feature_info(with_python YOSYS_ENABLE_PYTHON "Python scripting and embedding")
 add_feature_info(with_verific YOSYS_ENABLE_VERIFIC "Verific frontend integration")
+add_feature_info(with_ghdl YOSYS_GHDL_DIR "GHDL VHDL frontend (built-in ghdl command)")
 message(STATUS "")
 feature_summary(WHAT PACKAGES_FOUND
 	DEFAULT_DESCRIPTION)

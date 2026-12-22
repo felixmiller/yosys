@@ -24,3 +24,6 @@
 	path = libs/symfpu
 	url = https://github.com/YosysHQ/symfpu
 	branch = floatWithStatusFlags
+[submodule "frontends/ghdl/lib"]
+	path = frontends/ghdl/lib
+	url = https://github.com/ghdl/ghdl-yosys-plugin
